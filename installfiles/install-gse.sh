@@ -349,8 +349,8 @@ install_prerequisites() {
             pipx ensurepath > /dev/null 2>&1;
 
             # Prerequisites for Greenbode Security Assistant
-            curl -fsSL https://deb.nodesource.com/setup_$NODE_VERSION | sudo bash -  > /dev/null 2>&1;
-            apt-get update;
+            curl -fsSL https://deb.nodesource.com/setup_$NODE_VERSION | sudo bash - > /dev/null 2>&1;
+            apt-get update > /dev/null 2>&1;
             apt-get -y install nodejs > /dev/null 2>&1;
 
             # Prerequisites for Openvas-SMB
