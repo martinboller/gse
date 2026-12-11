@@ -30,7 +30,27 @@ Note: Due to the ugly hack made removing the Vagrant NIC uses (it gave me a lot 
 
 **Note 2023-11-04**: Used to be able to run the secondaries on 1 GB RAM and 1 shared CPU, but now need 2-4G B RAM and (preferably) 2 CPU's or better.
 
-Versions used:
+Latest versions used:
+Name | URL | Version
+---|---|---
+gvm-libs | https://github.com/greenbone/gvm-libs/ | 23.21.0
+ospd-openvas | https://github.com/greenbone/ospd-openvas/ | 22.10.6
+openvas-scanner | https://github.com/greenbone/openvas-scanner/ | 23.53.1
+GVM Daemon | https://github.com/greenbone/gvmd/ | 26.46.0
+GSA Daemon | https://github.com/greenbone/gsad/ | 27.8.0
+GSA | https://github.com/greenbone/gsa/ | 28.8.1
+openvas-smb | https://github.com/greenbone/openvas-smb | 22.5.10
+python-gvm | https://github.com/greenbone/python-gvm/ | 27.11.0
+gvm-tools | https://github.com/greenbone/gvm-tools/ | 26.1.2
+pg-gvm | https://github.com/greenbone/pg-gvm/ | 22.6.20
+notus-scanner | https://github.com/greenbone/notus-scanner/ | 23.0.1
+greenbone-feed-sync | https://github.com/greenbone/greenbone-feed-sync/ | 25.5.0
+valkey | https://github.com/valkey-io/valkey | 9.2.2
+paho-mqtt | https://pypi.org/project/paho-mqtt/ | 2.2.0
+impacket | https://pypi.org/project/impacket/ | 0.13.1
+Node.js | https://deb.nodesource.com | 22.xx
+
+Previous versions used:
 Name | URL | Version
 ---|---|---
 gvm-libs | https://github.com/greenbone/gvm-libs/ | 22.39.0
